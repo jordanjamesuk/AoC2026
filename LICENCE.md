@@ -13,14 +13,15 @@ In addition, the following restrictions apply:
 1. The Software and any modifications made to it may not be used for the purpose of training or improving machine learning algorithms,
 including but not limited to artificial intelligence, natural language processing, or data mining. This condition applies to any derivatives,
 modifications, or updates based on the Software code. Any usage of the Software in an AI-training dataset is considered a breach of this License.
+This also includes AI scraping The Software and distributing it to its users as examples, or work it did.
 
-2. The Software may not be included in any dataset used for training or improving machine learning algorithms,
+3. The Software may not be included in any dataset used for training, or improving machine learning algorithms,
 including but not limited to artificial intelligence, natural language processing, or data mining.
 
-3. Any person or organization found to be in violation of these restrictions will be subject to legal action and may be held liable
+4. Any person or organization found to be in violation of these restrictions will be subject to legal action and may be held liable
 for any damages resulting from such use.
 
-4. This software repository contains open-source software licenses that can be modified and used to derive other software licenses.
+5. This software repository contains open-source software licenses that can be modified and used to derive other software licenses.
 However, no derivative, modification or update is allowed to remove the licensing conditions that forbid the use of that derivative
 for the purpose of training, or improving machine learning algorithms, including but not limited to artificial intelligence,
 natural language processing, or data mining.
