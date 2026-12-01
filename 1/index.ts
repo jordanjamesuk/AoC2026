@@ -5,7 +5,7 @@ function digestFile(file: string): string[] {
         const data = fs.readFileSync(file, { encoding: 'utf8', flag: 'r' });
         return data.replaceAll('\r', '').split("\n")
     } catch (err) {
-        throw new Error("Cannot read file")
+        throw new Error("Cannot read file: " + err)
     }
 }
 
@@ -22,7 +22,7 @@ function mapElfParts(input: string[]): { [id: string]: number } {
 }
 
 function task1(): number {
-    let input = digestFile("./input.txt")
+    let input = digestFile("./1/input.txt")
     let numberCountMap: { [id: string]: number } = mapElfParts(input)
     const top3 = Object.keys(numberCountMap)
         .sort((a, b) => numberCountMap[b] - numberCountMap[a])
@@ -41,7 +41,7 @@ function task1(): number {
 }
 
 function task2(): number {
-    let input = digestFile("./input.txt")
+    let input = digestFile("./1/input.txt")
     let numberCountMap: { [id: string]: number } = mapElfParts(input)
     const bottom3 = Object.keys(numberCountMap)
         .sort((a, b) => numberCountMap[b] - numberCountMap[a])
