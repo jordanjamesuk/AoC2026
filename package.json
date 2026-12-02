@@ -7,7 +7,8 @@
   "type": "commonjs",
   "main": "index.js",
   "scripts": {
-    "task1": "node ./1/index.ts"
+    "day1": "node ./1/index.ts",
+    "day2": "node ./2/index.ts"
   },
   "devDependencies": {
     "@types/node": "^26.6.11",
